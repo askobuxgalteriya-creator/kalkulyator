@@ -1,21 +1,21 @@
 {
   "oddiy": {
     "avtArzon": { "min": 0, "max": 0 },
-    "avt": { "min": 200000, "max": 240000 },
+    "avt": { "min": 250000, "max": 290000 },
     "akm": { "min": 0, "max": 0 },
     "dsk": { "min": 0, "max": 0 },
     "kol": { "min": 30000,  "max": 40000  }
   },
   "aksiya": {
     "avtArzon": { "min": 0, "max": 0 },
-    "avt": { "min": 225000, "max": 265000 },
+    "avt": { "min": 280000, "max": 320000 },
     "akm": { "min": 0, "max": 0 },
     "dsk": { "min": 0, "max": 0 },
     "kol": { "min": 35000,  "max": 45000  }
   },
   "aksiya6": {
     "avtArzon": { "min": 0, "max": 0 },
-    "avt": { "min": 240000, "max": 295000},
+    "avt": { "min": 290000, "max": 345000},
     "akm": { "min": 0, "max": 0 },
     "dsk": { "min": 0, "max": 0 },
     "kol": { "min": 40000,  "max": 50000}
